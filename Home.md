@@ -1,4 +1,4 @@
-Welcome to the Research-on-the-Technology wiki!
+
 Technology in Sensors
 Visual detection (Pinker, 1998)
 -	A third of the human brain is involved in processing visual information
